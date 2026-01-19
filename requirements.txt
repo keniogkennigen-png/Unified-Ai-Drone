@@ -1,0 +1,25 @@
+# OmniDrone-AI Requirements
+# Core requirements
+numpy>=1.21.0
+opencv-python>=4.5.0
+pyserial>=3.5.0
+
+# MAVLink support
+pymavlink>=2.4.0
+
+# AI and Computer Vision
+# ultralytics>=8.0.0  # Optional: uncomment for YOLO support
+# torch>=1.9.0  # Optional: uncomment for PyTorch models
+
+# Depth camera support
+# pyrealsense2  # Optional: uncomment for Intel RealSense support
+
+# Development and testing
+pytest>=7.0.0
+pytest-asyncio>=0.20.0
+pytest-cov>=4.0.0
+black>=23.0.0
+flake8>=6.0.0
+
+# Simulation
+# mavsdk>=0.40.0  # Optional: uncomment for MAVSDK simulation support
